@@ -1,0 +1,3 @@
+# Prevents executables from getting uploaded
+*.exe
+*.out
